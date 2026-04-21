@@ -1,0 +1,97 @@
+.home{
+    width: 100%;
+    height: 100%;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+}
+@media screen and (max-width:834px) {
+    .header{
+        li{
+            /* width: 30%; */
+            height: 40%;
+        }
+        .but{
+            position: relative;
+            .uu{
+                display: none;
+            }
+            .go{
+                width: 70%;
+                height: 50%;
+                /* background-color: brown; */
+                display: flex;
+                justify-content: center;
+                align-items: center;
+
+            }
+            .nah{
+                width: 116%;
+                height: 18vh;
+                /* background-color: brown; */
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                flex-direction: column;
+                position: absolute;
+                top: 65%;
+                right: -5%;
+                border-radius: 20px;
+                .hah{
+                    width: 100%;
+                    height: 100%;
+                    background-color: silver;
+                    display: flex;
+                    justify-content: center;
+                    align-items: center;
+                    flex-direction: column;
+                    border-radius: 20px;
+                    gap: 10px;
+                }
+            }
+
+            button{
+                   width: 70px;
+    height: 50px;
+    border-radius: 12px;
+    border: solid black;
+    box-shadow: 0 0 5px;
+            }
+            button:hover{
+                 cursor: pointer;
+    background-color: burlywood;
+            }
+        }
+    }
+    .min{
+        .box{
+            height: 38%;
+        }
+    }
+}
+@media screen and (max-width:360px) {
+            .header{
+                .logo{
+                    width: 27%;
+                    background-color: blue;
+                    font-size: 9px;
+                }
+                 .but{
+                        width: 13%;
+                        background-color: azure;
+                    }
+                    nav{
+                        width: 60%;
+                        background-color: aquamarine;
+                        ul{
+                            background-color: chartreuse;
+                            
+                            li{
+                                background-color: chocolate;
+                                width: 23%;
+                            }
+                        }
+                    }
+            }
+}

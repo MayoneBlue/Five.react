@@ -1,0 +1,85 @@
+.header{
+    width: 100%;
+    height: 15vh;
+    background-color: antiquewhite;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    box-shadow: 0 0 10px;
+    position: fixed;
+    top: 0px;
+    bottom: 0px;
+    z-index: 999999999999999;
+}
+.logo{
+    width: 30%;
+    height: 100%;
+    /* background-color: brown; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+}
+
+nav{
+    width: 55%;
+    height: 100%;
+    /* background-color: silver; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+ul{
+    width: 100%;
+    height: 90%;
+    /* background-color: blueviolet; */
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    flex-direction: row;
+   
+
+}
+li{
+    width: 20%;
+    height: 70%;
+    /* background-color: blue; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    list-style: none;
+    border-radius: 8px;
+    border: solid black;
+    font-size: 20px;
+     box-shadow: 0 0 5px;
+}
+.but{
+    width: 15%;
+    height: 100%;
+    /* background-color: aqua; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    gap: 30px;
+}
+.uu{
+    width: 70px;
+    height: 50px;
+    border-radius: 12px;
+    border: solid black;
+    box-shadow: 0 0 5px;
+}
+.uu:hover{
+    cursor: pointer;
+    background-color: burlywood;
+}
+li:hover{
+    cursor: pointer;
+    background-color: burlywood;
+}
+.go{
+    display: none;
+}
